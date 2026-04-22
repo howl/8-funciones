@@ -20,3 +20,15 @@ function suma(a, b) {
 }
 
 console.log(suma(5, 8));
+
+/**
+ * Recibe un numero y devuelve true si es par o false si es impar.
+ * @param {number} numero - Número del que comprobar si es par o impar.
+ * @returns {boolean} - True si es par, false si es impar.
+ */
+function esPar(numero) {
+  return !(numero % 2) ? true : false;
+}
+
+console.log(esPar(42));
+console.log(esPar(33));
