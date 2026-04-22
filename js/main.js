@@ -1,6 +1,7 @@
 /**
  * Devuelve un saludo con el nombre que se le pase.
  * @param {string} nombre - Nombre al que saludar.
+ * @returns {string} - Saludo devuelto como string.
  */
 function saludar(nombre) {
   return `¡Hola, ${nombre}!`;
