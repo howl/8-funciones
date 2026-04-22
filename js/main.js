@@ -48,3 +48,14 @@ function mayorDeTres(a, b, c) {
 }
 
 console.log(mayorDeTres(5, 34, 9));
+
+/**
+ * Recibe grados Celsius y los devuelve en Fahrenheit.
+ * @param {number} celsius - Grados celsius a convertir.
+ * @returns {number} - Grados fahrenheit correspondientes.
+ */
+function celsiusAFahrenheit(celsius) {
+  return (celsius * 9 / 5) + 32;
+}
+
+console.log(celsiusAFahrenheit(16));
