@@ -32,3 +32,19 @@ function esPar(numero) {
 
 console.log(esPar(42));
 console.log(esPar(33));
+
+/**
+ * Recibe 3 números y devuelve al mayor de ellos.
+ * @param {number} a - Primer número.
+ * @param {number} b - Segundo número.
+ * @param {number} c - Tercer número.
+ * @returns {number} - El número mayor.
+ */
+function mayorDeTres(a, b, c) {
+  let mayor = a;
+  if (b > mayor) mayor = b;
+  if (c > mayor) mayor = c;
+  return mayor;
+}
+
+console.log(mayorDeTres(5, 34, 9));
